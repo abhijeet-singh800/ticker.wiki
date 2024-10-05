@@ -5,5 +5,3 @@ There are three scopes of Documentation for this project
 - `contributions` is a reference guide for efficient development of the project.
 - `internals` discuss about the internal structure of the Project which can provide special insight for the contributions efforts.
 - `incoming` documents the vision and incoming features to the Project.
-
-Fell free to dig down to learn more about the project.
