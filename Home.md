@@ -1,4 +1,4 @@
-<h1 style="text-align:center;">Ticker </h1>
+<h1 style="text-align:center;"> <img src="../public/icon/extension-icon.png" alt="Extension Logo" width="50" align="center"/> Ticker </h1>
 
 This is the home page for this documentation regarding the Ticker web extension.
 
