@@ -1,5 +1,5 @@
 ## Usage 
-- [Installing and Uninstalling](wiki/Installing-Uninstalling-Instructions)
+- [Installing and Uninstalling](https://github.com/abhijeet-singh800/ticker/wiki/Installing-Uninstalling-Instructions)
 - [Onboarding](wiki/Onboarding)
 - [Application Home Page](wiki/Home-Page)
 - [Managing Tasks](wiki/Managing-Tasks)
