@@ -1,7 +1,7 @@
 [Home](wiki/Home)
 
 ## Usage 
-- [Installing and Uninstalling](wiki/usage/Installing-Uninstalling-Instructions)
+- [Installing and Uninstalling](wiki/Installing-Uninstalling-Instructions)
 - [Onboarding](wiki/usage/Onboarding)
 - [Application Home Page](wiki/usage/Home-Page)
 - [Managing Tasks](wiki/usage/Managing-Tasks)
