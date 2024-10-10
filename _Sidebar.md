@@ -1,13 +1,13 @@
 ## Usage 
 - [Installing and Uninstalling](https://github.com/abhijeet-singh800/ticker/wiki/Installing-Uninstalling-Instructions)
-- [Onboarding](wiki/Onboarding)
-- [Application Home Page](wiki/Home-Page)
-- [Managing Tasks](wiki/Managing-Tasks)
-- [Adding new Task List](wiki/Adding-New-Task-List)
-- [Updating the Settings](wiki/Updating-Settings)
+- [Onboarding](https://github.com/abhijeet-singh800/ticker/wiki/Onboarding)
+- [Application Home Page](https://github.com/abhijeet-singh800/ticker/wiki/Home-Page)
+- [Managing Tasks](https://github.com/abhijeet-singh800/ticker/wiki/Managing-Tasks)
+- [Adding new Task List](https://github.com/abhijeet-singh800/ticker/wiki/Adding-New-Task-List)
+- [Updating the Settings](https://github.com/abhijeet-singh800/ticker/wiki/Updating-Settings)
 
 ## Internals 
-- [Project Organizations and Principals](wiki/Project-&-Organization-Principals)
+- [Project Organizations and Principals](https://github.com/abhijeet-singh800/ticker/wiki/Project-&-Organization-Principals)
 - [Documentation Principals](wiki/Documentation-Principals)
 - [Testing Principals](wiki/Testing-Principals)
 - [Repository Structure](wiki/Repository-Structure)
